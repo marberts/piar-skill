@@ -1,5 +1,5 @@
 ---
-name: piar-offline
+name: piar
 description: Use for any task involving the R package "piar" (Price Index Aggregation in R) — building CPI/PPI or other bilateral/multilateral price indexes from raw price data; calculating price relatives; making elementary (Jevons/Dutot/Carli) indexes; building a price index aggregation structure from a hierarchical classification and weights; aggregating elementary indexes up a hierarchy; chaining, rebasing, or splicing indexes over time; GEKS or other multilateral methods; imputing missing prices; outlier detection in price relatives; or working with piar's piar_index / piar_aggregation_structure objects (chain, aggregate, merge, stack, contrib, etc.). Trigger whenever the user mentions "piar", price index / index number construction in R, elementary aggregates, GEKS/splicing, or price relatives. This is the fully self-contained, offline version with no internet-dependent links — supersedes any older "piar" skill built around fetch-based references.
 ---
 
